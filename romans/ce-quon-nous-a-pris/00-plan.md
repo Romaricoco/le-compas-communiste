@@ -39,35 +39,27 @@
 - **Les lieux réels du centre :** la mairie (dont le hall a été brièvement envahi ce jour-là), la rue de Rome, la rue Paradis, la rue Saint-Ferréol (l'hyper-centre, cœur des pillages).
 - **La boutique :** une enseigne de vêtements inventée, rue Saint-Ferréol. Les marques ne sont jamais nommées : « la virgule », « le crocodile », « la doudoune à trois cents ».
 
-## Structure
+## Structure (version longue — 32 chapitres, environ 37 700 mots)
 
-**Prologue** — 17 h 42, rue Saint-Ferréol. Malika, la doudoune dans les bras. Une policière à la porte. C'est Nadia.
+**Prologue** — 17 h 42, rue Saint-Ferréol. Le face-à-face.
 
-**Partie I — Le matin**
-1. *Malika* — 10 h. La cité, la mère qui part nettoyer les bureaux vides, Mamie Zohra et la date.
-2. *Nadia* — 7 h. Le vestiaire, le briefing, la blague d'un collègue.
-3. *Enzo* — 12 h. Le métro. La doudoune, la vanille des Comores, le contrôleur.
-4. *Zohra* — Nanterre, 17 octobre 1961 (interlude).
+**Partie I — Le matin** : 1. Malika · 2. Nadia · 3. Samia (bureaux vides) · 4. Léa (Nani Anahit) · 5. Enzo (métro) · 6. Zohra (1961, le costume)
 
-**Partie II — L'après-midi**
-5. *Malika* — Le cortège. La joie d'être nombreux.
-6. *Nadia* — La mairie, les gaz, la ligne qui recule.
-7. *Enzo* — La première vitrine. Il filme, il crie, personne n'écoute.
-8. *Malika* — La boutique. Tout est possible pendant quatre minutes.
-9. *Nadia* — Le face-à-face (on rejoint le prologue). Antigone et Créon, sans texte.
-10. *Zohra* — Le pont de Neuilly (interlude).
+**Partie II — L'après-midi** : 7. Malika (cortège) · 8. Kevin (la bouteille, son père dans la manif) · 9. Nadia (repli sur la mairie) · 10. Enzo (première vitrine) · 11. Léa (la chaîne humaine devant la bijouterie) · 12. Zohra (seule devant la télé) · 13. Malika (la boutique) · 14. Nadia (le face-à-face) · 15. Samia (elle voit sa fille rue Pavillon) · 16. Zohra (1961, le pont)
 
-**Partie III — La nuit, le dimanche**
-11. *Enzo* — Le fourgon. La garde à vue.
-12. *Malika* — La doudoune dans le placard. Elle ne la porte pas.
-13. *Nadia* — Le procès-verbal. Un nom à écrire, ou pas.
-14. *Malika* — Dimanche. Les vitrines en planches. Mamie Zohra devant la télé : « Vous pleurez une vitrine… »
-15. *Nadia* — Elle remonte aux Hirondelles en civil.
+**Partie III — La nuit, le dimanche** : 17. Enzo (cellule) · 18. Mouss (la vidéo) · 19. Malika (la doudoune au placard) · 20. Nadia (le procès-verbal) · 21. Kevin (la cuisine de Vitrolles) · 22. Enzo (retour à pied, « Ce qu'on nous dit ») · 23. Malika (le verre, Mamie Zohra devant la télé) · 24. Mouss (les caméras, la vanille) · 25. Nadia (le banc)
 
-**Épilogue** — Deux semaines plus tard. Le préau du collège.
+**Partie IV — Après** : 26. Zohra (Marseille, 1974) · 27. Nadia (IGPN) · 28. Enzo (chez Ilyes) · 29. Samia (elle essaie la doudoune) · 30. Nadia (les archives, Kevin) · 31. Léa (Kevorkian, les chaussettes) · 32. Malika (rentrée, « Ne jamais dire qui a cousu »)
+
+**Épilogue** — Mercredi 4 novembre, préau du collège.
+
+## Notes de cohérence
+
+- Vacances de la Toussaint 2026 (zone B) : du 17 octobre au 2 novembre. Les scènes de lycée et de collège sont donc placées après la rentrée.
+- La station Vieux-Port est sur la ligne 1. La bande descend de la ligne 2 à Noailles.
+- Inventés : la cité des Hirondelles, la cité des Tilleuls, Urban Line, Lavandin Assurances, la bijouterie Kevorkian, tous les personnages.
 
 ## État d'avancement
 
-- [x] Prologue
-- [x] Chapitres 1 à 4
-- [x] Chapitres 5 à 15, épilogue
+- [x] Version courte (environ 14 000 mots)
+- [x] Version longue (environ 37 700 mots)

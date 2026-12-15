@@ -10,7 +10,7 @@ Enzo n'était pas journaliste. Il ne savait pas très bien ce qu'il était. Il s
 
 Il avait passé trois jours à se demander ce qu'il pourrait faire. Il avait pensé à écrire un article, un texte, un long post sur les réseaux pour expliquer. Il avait commencé. Il avait écrit trois pages. Il avait relu. Ça sonnait comme un tract. Comme toujours. Il avait tout effacé.
 
-Et puis, dimanche soir, il était tombé sur une photo de son grand-père, dans le salon de sa mère. Son grand-père en bleu de travail, sur le quai de la Joliette, en 1979, avec une banderole derrière lui : *DOCKERS EN GRÈVE — SOLIDARITÉ.* Et Enzo s'était rappelé ce que son grand-père disait toujours, quand Enzo lui parlait de ses livres : *Les livres, c'est bien, petit. Mais la solidarité, ça se lit pas. Ça se fait. Avec les mains. Avec les pieds. Tu vas chez les gens.*
+Et puis il y avait eu, dimanche matin, la photo de son grand-père que sa mère avait posée contre le sucrier, sur la table du petit-déjeuner. Son grand-père en bleu de travail, sur le quai de la Joliette, en 1979, avec une banderole derrière lui : *DOCKERS EN GRÈVE — SOLIDARITÉ.* Et Enzo s'était rappelé ce que son grand-père disait toujours, quand Enzo lui parlait de ses livres : *Les livres, c'est bien, petit. Mais la solidarité, ça se lit pas. Ça se fait. Avec les mains. Avec les pieds. Tu vas chez les gens.*
 
 Alors il allait chez les gens.
 

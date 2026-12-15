@@ -36,12 +36,12 @@
 
 - Littérature et fiction > Littérature contemporaine
 - Littérature et fiction > Romans culturels et historiques
-- Littérature et fiction > Romans courts
+- *(3e catégorie à choisir dans la liste proposée par KDP, côté fiction sociale ou culturelle : les intitulés exacts changent selon les marketplaces)*
 
 ## Prix suggéré
 
-- **Ebook :** 2,99 € (redevance de 70 %, prix d'appel pour un premier titre et un texte court)
-- **Broché :** environ 9,90 € (environ 90 à 100 pages)
+- **Ebook :** 3,99 € au lancement, puis 4,99 € (redevance de 70 %)
+- **Broché :** environ 13,90 € (environ 190 à 210 pages au format 13,97 × 21,59 cm)
 - **Lancement :** inscription à KDP Select et 5 jours gratuits pour récolter les premiers avis.
 
 ## À savoir avant de publier
