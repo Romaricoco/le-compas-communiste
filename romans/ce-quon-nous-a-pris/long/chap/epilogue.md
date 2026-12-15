@@ -1,7 +1,7 @@
 ## Épilogue
 
 
-### Deux semaines plus tard — préau du collège
+### Mercredi 4 novembre — préau du collège
 
 Il pleuvait sur Marseille, ce qui n'arrivait presque jamais, et la pluie faisait sur le toit du préau un bruit de tôle qui rappela quelque chose à Mamie Zohra, assise au premier rang, dans un fauteuil roulant qu'on avait emprunté à l'infirmerie.
 
