@@ -182,3 +182,12 @@
 /* Bandeau des trois portes : gris clair (choix de rom) */
 .portes { background:#c4c4c4; box-shadow:0 0 0 100vmax #c4c4c4; }
 .portes .porte { border-color:#1a1210; }
+/* Sommaire : simple liste, pas de blocs */
+.projets-grille { display:block; }
+.projets-grille .appar { animation:none; }
+.projet, .projet:hover { display:flex; align-items:baseline; gap:18px; flex-wrap:wrap; height:auto; padding:14px 4px; background:transparent; border:0; border-bottom:1px solid rgba(26,18,16,.25); box-shadow:none; transform:none; }
+.projet:hover h3 { text-decoration:underline; }
+.projet .genre { min-width:110px; color:var(--gris); }
+.projet h3 { font-size:22px; margin:0; min-width:260px; }
+.projet p { font-size:15px; margin:0; flex:1; }
+@media (max-width:760px) { .projet .genre, .projet h3 { min-width:0; } .projet { gap:4px 12px; } }
