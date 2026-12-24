@@ -1,22 +1,22 @@
 /* Apparence claire du petit jeu (Compas). Aucun changement de fonctionnement. */
 html.compas-clair {
-  --paper:#f5d99f; --paper-deep:#f0cf8c; --paper-edge:#e8c27a;
+  --paper:#ffffff; --paper-deep:#ffe27a; --paper-edge:#ffd23f;
   --ink:#2a1410; --ink-soft:#4a2a1e; --ink-mute:#6a4a38;
   --rule:rgba(36,22,19,.2);
   --red-bright:#b3261a; --blue-bright:#1f5f8b;
 }
-html.compas-clair, html.compas-clair body, html.compas-clair #root { background:#f5d99f; color:#241613; }
+html.compas-clair, html.compas-clair body, html.compas-clair #root { background:#ffffff; color:#241613; }
 html.compas-clair .earth-spacer { height:24px; }
-html.compas-clair .topbar { background:#fff0cc; border-bottom-color:var(--red); }
+html.compas-clair .topbar { background:#ffffff; border-bottom-color:var(--red); }
 html.compas-clair .brand h1 { color:#241613; }
 html.compas-clair .brand .tag { color:#6b5a4d; }
 html.compas-clair .nav a { color:#4a3b32; }
 html.compas-clair .nav a.active { color:#fff; }
-html.compas-clair .scanner { background:#fff0cc; border-color:rgba(36,22,19,.18); }
+html.compas-clair .scanner { background:#ffffff; border-color:rgba(36,22,19,.18); }
 html.compas-clair main > .scanner { border-color:rgba(36,22,19,.18); }
 html.compas-clair .scanner-body h2 { text-shadow:none; }
 html.compas-clair .scanner-body h2 .hl { color:#fff; }
-html.compas-clair .scanner-body p.sub b { color:#f5d99f; }
+html.compas-clair .scanner-body p.sub b { color:#ffffff; }
 html.compas-clair .jaures-bar { background:#8b1a12; }
 html.compas-clair .jaures-quote { color:#fff; }
 html.compas-clair .jaures-author { color:rgba(255,255,255,.75); }
@@ -30,14 +30,14 @@ html.compas-clair .needle:not(.communist):not(.capitalist) .lbl b { color:#24161
 html.compas-clair .needle.communist { background:#b3261a; }
 html.compas-clair .needle.capitalist { background:#1f5f8b; }
 html.compas-clair .needle .lbl b { text-shadow:none; }
-html.compas-clair .verdict { background:#f0cf8c; }
+html.compas-clair .verdict { background:#ffe27a; }
 html.compas-clair .justification .lbl { color:#ff9a8c; }
 html.compas-clair .summary-bar .b-cap, html.compas-clair .summary-bar .b-com { color:#fff; }
 html.compas-clair .nav a:not(.active):hover { background:rgba(36,22,19,.08); }
 html.compas-clair .status { animation:none; box-shadow:none; text-shadow:none; }
 
 html.compas-clair .topbar { background:#c4201a; border-bottom-color:#7e130f; }
-html.compas-clair .brand h1, html.compas-clair .brand .tag, html.compas-clair .nav a { color:#fff0cc; }
+html.compas-clair .brand h1, html.compas-clair .brand .tag, html.compas-clair .nav a { color:#ffffff; }
 html.compas-clair .brand .tag b { color:#ffd36a; }
 html.compas-clair .nav a.active { background:#7e130f; }
 html.compas-clair .install-btn { background:#7e130f; }
