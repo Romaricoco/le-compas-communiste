@@ -49,7 +49,6 @@ function Accueil() {
           <path pathLength="1" d="M0 220 C 200 60, 380 280, 600 150 S 1000 20, 1200 120" />
         </svg>
         <div className="hero-texte">
-          <p className="surtitre">{NOM}</p>
           <h1>Voir.<br />Lire.<br />Rejoindre.</h1>
           <p className="promesse"><AFaire>phrase de promesse à écrire par rom</AFaire></p>
         </div>
@@ -265,7 +264,7 @@ export default function Site() {
       </header>
       <Contenu />
       <footer className="pied">
-        <span>★ {NOM}</span>
+        <span>★</span>
         <span>« À chacun selon ses besoins. » — Marx</span>
       </footer>
     </div>
