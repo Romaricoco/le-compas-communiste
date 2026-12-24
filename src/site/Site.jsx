@@ -53,6 +53,10 @@ function Accueil() {
           <h1>Voir.<br />Lire.<br />Rejoindre.</h1>
           <p className="promesse"><AFaire>phrase de promesse à écrire par rom</AFaire></p>
         </div>
+        <figure className="hero-image">
+          <img src="/portraits/felix.webp" alt="Portrait de Félix, personnage du long métrage" />
+          <figcaption>Félix et la Re-Retirada · animation, en préparation</figcaption>
+        </figure>
       </section>
 
       <section className="portes">
