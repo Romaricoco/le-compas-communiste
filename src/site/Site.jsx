@@ -1,15 +1,17 @@
 import { useEffect, useState } from 'react';
 import './site.css';
 import Compas from '../Compas.jsx';
-import Boussole from './Boussole.jsx';
 import FilRouge from './FilRouge.jsx';
+
+// Nom provisoire du site : à choisir avec rom (le nom actuel désigne surtout l'outil).
+export const NOM = 'Le Compas communiste';
 
 const PAGES = [
   { id: 'voir', label: 'Voir' },
-  { id: 'compas', label: 'Le Compas' },
+  { id: 'film', label: 'Film' },
   { id: 'lire', label: 'Lire' },
   { id: 'penser', label: 'Penser' },
-  { id: 'film', label: 'Film' },
+  { id: 'compas', label: 'Petit jeu' },
   { id: 'rejoindre', label: 'Rejoindre' },
   { id: 'apropos', label: 'À propos' },
 ];
@@ -29,42 +31,44 @@ function Apparition({ children, className = '' }) {
   return <div className={`appar ${className}`}>{children}</div>;
 }
 
+const PROJETS = [
+  ['#/voir', 'Film', 'Le Fil Rouge', 'Films libres sur l\'histoire de l\'émancipation.'],
+  ['#/voir', 'Animation', 'L\'Inexistant', 'Pâte à modeler et IA. Humour noir et utopies.'],
+  ['#/film', 'Long métrage', 'Félix et la Re-Retirada', 'Animation noir et blanc, en préparation.'],
+  ['#/lire', 'Poèmes', 'Poèmes en force', 'Le recueil, illustré.'],
+  ['#/lire', 'Dessins', 'Galerie', 'Classée par thèmes.'],
+  ['#/penser', 'Réflexion', 'Penser l\'idée communiste', 'Une question par texte, ouverte à la discussion.'],
+  ['#/compas', 'Petit jeu', 'Le Compas', 'Un petit jeu : passe une idée au compas, et vois de quel côté elle penche.'],
+];
+
 function Accueil() {
   return (
     <>
-      <section className="hero">
-        <Boussole />
+      <section className="hero hero-fil">
+        <svg className="hero-trace" viewBox="0 0 1200 300" preserveAspectRatio="none" aria-hidden="true">
+          <path pathLength="1" d="M0 220 C 200 60, 380 280, 600 150 S 1000 20, 1200 120" />
+        </svg>
         <div className="hero-texte">
-          <p className="surtitre">Le Compas communiste</p>
-          <h1>Distinguer<br />pour agir.</h1>
-          <p className="promesse">Des films, un outil, des poèmes, des idées. Pour voir, lire, et se rejoindre.</p>
-          <p className="note-promesse"><AFaire>phrase de promesse à valider ou remplacer par rom</AFaire></p>
+          <p className="surtitre">{NOM}</p>
+          <h1>Voir.<br />Lire.<br />Rejoindre.</h1>
+          <p className="promesse"><AFaire>phrase de promesse à écrire par rom</AFaire></p>
         </div>
       </section>
 
       <section className="portes">
-        <Apparition><a className="porte" href="#/voir"><span className="porte-n">01</span><h2>Voir</h2><p>Les films du Fil Rouge, L'Inexistant, et le long métrage Félix et la Re-Retirada.</p><span className="fleche">→</span></a></Apparition>
-        <Apparition><a className="porte" href="#/lire"><span className="porte-n">02</span><h2>Lire</h2><p>Poèmes, dessins, et le travail de réflexion sur l'idée communiste.</p><span className="fleche">→</span></a></Apparition>
+        <Apparition><a className="porte" href="#/voir"><span className="porte-n">01</span><h2>Voir</h2><p>Les films, les animations, le long métrage.</p><span className="fleche">→</span></a></Apparition>
+        <Apparition><a className="porte" href="#/lire"><span className="porte-n">02</span><h2>Lire</h2><p>Poèmes, dessins, réflexion sur l'idée communiste.</p><span className="fleche">→</span></a></Apparition>
         <Apparition><a className="porte" href="#/rejoindre"><span className="porte-n">03</span><h2>Rejoindre</h2><p>Écrire, recevoir la lettre, venir aux rencontres.</p><span className="fleche">→</span></a></Apparition>
       </section>
 
-      <Apparition>
-        <section className="bandeau-outil">
-          <div>
-            <p className="surtitre">L'outil</p>
-            <h2>Passe une idée au compas.</h2>
-            <p>Une réforme, un événement, une vidéo, une image : le Compas la lit sur quatre axes et dit de quel côté elle penche, du commun ou du capital.</p>
-          </div>
-          <a className="bouton" href="#/compas">Ouvrir le Compas</a>
-        </section>
-      </Apparition>
-
-      <Apparition>
-        <blockquote className="citation">
-          « Le capitalisme porte en lui la guerre comme la nuée porte l'orage. »
-          <cite>Jean Jaurès</cite>
-        </blockquote>
-      </Apparition>
+      <section className="projets">
+        <h2 className="projets-titre">Tout ce qu'il y a ici</h2>
+        <div className="projets-grille">
+          {PROJETS.map(([href, genre, titre, texte]) => (
+            <Apparition key={titre}><a className="projet" href={href}><span className="genre">{genre}</span><h3>{titre}</h3><p>{texte}</p></a></Apparition>
+          ))}
+        </div>
+      </section>
     </>
   );
 }
@@ -249,7 +253,7 @@ export default function Site() {
     <div className="site">
       <FilRouge />
       <header className="entete">
-        <a className="marque" href="#/"><span className="etoile">★</span> Le Compas communiste</a>
+        <a className="marque" href="#/"><span className="etoile">★</span> {NOM}</a>
         <button className="burger" aria-label="Menu" aria-expanded={menu} onClick={() => setMenu(!menu)}>☰</button>
         <nav className={menu ? 'ouvert' : ''}>
           {PAGES.map((p) => <a key={p.id} href={`#/${p.id}`} className={route === p.id ? 'actif' : ''}>{p.label}</a>)}
@@ -257,7 +261,7 @@ export default function Site() {
       </header>
       <Contenu />
       <footer className="pied">
-        <span>★ Le Compas communiste</span>
+        <span>★ {NOM}</span>
         <span>« À chacun selon ses besoins. » — Marx</span>
       </footer>
     </div>
