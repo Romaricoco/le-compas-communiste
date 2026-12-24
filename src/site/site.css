@@ -180,5 +180,5 @@
 .hero-trace path { stroke:#fff; }
 .projets-titre { border-left-color:#c4201a; }
 /* Bandeau des trois portes : gris clair (choix de rom) */
-.portes { background:#e4e4e4; box-shadow:0 0 0 100vmax #e4e4e4; }
+.portes { background:#c4c4c4; box-shadow:0 0 0 100vmax #c4c4c4; }
 .portes .porte { border-color:#1a1210; }
