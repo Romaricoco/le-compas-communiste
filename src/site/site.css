@@ -200,3 +200,15 @@
 :root { --noir:#b9b5ae; --noir2:#b9b5ae; }
 .site { background:#b9b5ae; }
 .bloc, .extrait, .cadre-video, .inscription input { background:#cbc8c1; }
+/* Gris pierre plus sombre, grain minéral (SVG, sans image) */
+:root { --noir:#a29e97; --noir2:#a29e97; }
+.site {
+  background-color:#a29e97;
+  background-image:
+    url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='320' height='320'><filter id='n' x='0' y='0' width='100%25' height='100%25'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' seed='7' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .1  0 0 0 0 .09  0 0 0 0 .08  0 0 0 .55 -.12'/></filter><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>"),
+    url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='900' height='900'><filter id='m' x='0' y='0' width='100%25' height='100%25'><feTurbulence type='fractalNoise' baseFrequency='.006 .012' numOctaves='4' seed='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .15  0 0 0 0 .13  0 0 0 0 .12  0 0 0 .5 -.14'/></filter><rect width='100%25' height='100%25' filter='url(%23m)'/></svg>");
+}
+.bloc, .extrait, .cadre-video, .inscription input { background:rgba(205,201,194,.55); }
+.site main h1:not(.hero-fil *), .site main h2:not(.hero-fil *), .site main h3:not(.hero-fil *), .projet h3 { color:#9c1510; }
+.projet, .projet:hover { border-bottom-color:rgba(26,18,16,.45); }
+.projet .genre { color:#3a2418; }
