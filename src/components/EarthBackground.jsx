@@ -7,7 +7,15 @@ export default function EarthBackground() {
   useEffect(() => {
     const mount = mountRef.current
 
-    const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true })
+    // Repli : si WebGL ne démarre pas (vieux appareil, mode économie), on garde le fond sombre
+    // au lieu de faire planter toute la page.
+    let renderer
+    try {
+      renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true })
+    } catch (e) {
+      console.warn('[compas] WebGL indisponible, fond simplifié :', e)
+      return
+    }
     renderer.setSize(window.innerWidth, window.innerHeight)
     renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2))
     mount.appendChild(renderer.domElement)
@@ -218,7 +226,7 @@ export default function EarthBackground() {
 
   return (
     <>
-      <div ref={mountRef} style={{ position: 'fixed', inset: 0, zIndex: 0, pointerEvents: 'auto', background: '#000' }} />
+      <div ref={mountRef} style={{ position: 'fixed', inset: 0, zIndex: 0, pointerEvents: 'auto', background: 'radial-gradient(ellipse at 70% 40%, #2a0c0e 0%, #0b0305 60%, #000 100%)' }} />
       <div style={{
         position: 'fixed', inset: 0, zIndex: 1, pointerEvents: 'none',
         background: 'linear-gradient(to bottom, rgba(0,0,0,0.1) 0%, rgba(0,0,0,0) 35%, rgba(0,0,0,0.55) 75%, rgba(0,0,0,0.88) 100%)',
