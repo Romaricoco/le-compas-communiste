@@ -1,6 +1,6 @@
 /* Apparence claire du petit jeu (Compas). Aucun changement de fonctionnement. */
 html.compas-clair {
-  --paper:#ffffff; --paper-deep:#ffe27a; --paper-edge:#ffd23f;
+  --paper:#ffffff; --paper-deep:#ffffff; --paper-edge:#ffffff;
   --ink:#2a1410; --ink-soft:#4a2a1e; --ink-mute:#6a4a38;
   --rule:rgba(36,22,19,.2);
   --red-bright:#b3261a; --blue-bright:#1f5f8b;
@@ -30,7 +30,7 @@ html.compas-clair .needle:not(.communist):not(.capitalist) .lbl b { color:#24161
 html.compas-clair .needle.communist { background:#b3261a; }
 html.compas-clair .needle.capitalist { background:#1f5f8b; }
 html.compas-clair .needle .lbl b { text-shadow:none; }
-html.compas-clair .verdict { background:#ffe27a; }
+html.compas-clair .verdict { background:#ffffff; }
 html.compas-clair .justification .lbl { color:#ff9a8c; }
 html.compas-clair .summary-bar .b-cap, html.compas-clair .summary-bar .b-com { color:#fff; }
 html.compas-clair .nav a:not(.active):hover { background:rgba(36,22,19,.08); }
@@ -38,7 +38,7 @@ html.compas-clair .status { animation:none; box-shadow:none; text-shadow:none; }
 
 html.compas-clair .topbar { background:#c4201a; border-bottom-color:#7e130f; }
 html.compas-clair .brand h1, html.compas-clair .brand .tag, html.compas-clair .nav a { color:#ffffff; }
-html.compas-clair .brand .tag b { color:#ffd36a; }
+html.compas-clair .brand .tag b { color:#ffffff; }
 html.compas-clair .nav a.active { background:#7e130f; }
 html.compas-clair .install-btn { background:#7e130f; }
 html.compas-clair .scanner { border:2px solid rgba(42,20,16,.3); }

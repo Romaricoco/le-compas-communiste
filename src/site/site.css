@@ -55,7 +55,7 @@
 .bloc p + p, .bloc p + .cadre-video { margin-top:12px; }
 .bloc a { color:var(--rouge2); }
 .petit { font-size:14px; color:var(--gris); }
-.cadre-video { aspect-ratio:16/9; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:8px; margin-top:16px; background:#ffe27a; border:1px dashed rgba(42,20,16,.35); font-family:"Space Mono",monospace; font-size:13px; color:var(--gris); }
+.cadre-video { aspect-ratio:16/9; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:8px; margin-top:16px; background:#ffffff; border:1px dashed rgba(42,20,16,.35); font-family:"Space Mono",monospace; font-size:13px; color:var(--gris); }
 .extrait { margin:0 0 24px; padding:28px; border-left:4px solid var(--creme); background:rgba(192,40,28,.07); }
 .extrait blockquote { font-size:26px; font-style:italic; line-height:1.35; }
 .extrait figcaption { margin-top:10px; font-size:14px; color:var(--gris); }
@@ -68,7 +68,7 @@
 .essais li { display:flex; gap:16px; padding:14px 0; border-top:1px solid rgba(42,20,16,.14); }
 .essai-n { font-family:Oswald,sans-serif; font-size:38px; color:var(--rouge2); line-height:1; min-width:30px; }
 .inscription { display:flex; gap:10px; margin-top:14px; flex-wrap:wrap; }
-.inscription input { flex:1; min-width:200px; padding:12px; background:#ffe27a; color:var(--creme); border:1px solid rgba(42,20,16,.3); font-family:"Space Mono",monospace; }
+.inscription input { flex:1; min-width:200px; padding:12px; background:#ffffff; color:var(--creme); border:1px solid rgba(42,20,16,.3); font-family:"Space Mono",monospace; }
 
 .afaire { display:inline-block; background:rgba(226,64,47,.14); border:1px dashed var(--rouge2); color:#8a1d12; padding:2px 10px; font-family:"Space Mono",monospace; font-size:13px; font-style:normal; }
 .afaire b { background:var(--rouge); color:#fff; padding:0 6px; margin-right:6px; text-transform:uppercase; font-size:11px; }
@@ -122,12 +122,12 @@
 .entete { background:#c4201a; border-bottom:4px solid #7e130f; box-shadow:none; }
 .entete .marque, .entete .etoile { color:#ffffff; }
 .entete nav a { color:#ffffff; }
-.entete nav a:hover, .entete nav a.actif { color:#fff; box-shadow:inset 0 -3px 0 #ffd36a; }
+.entete nav a:hover, .entete nav a.actif { color:#fff; box-shadow:inset 0 -3px 0 #ffffff; }
 .burger { color:#ffffff; border-color:rgba(255,240,204,.6); }
 .hero-fil { background:#c4201a; box-shadow:0 0 0 100vmax #c4201a; clip-path:inset(0 -100vmax); margin-top:0; }
 .hero-fil h1, .hero-fil .promesse { color:#ffffff; }
 .hero-fil .afaire { background:#ffffff; color:#7e130f; border-color:#7e130f; }
-.hero-trace path { stroke:#ffd36a; }
+.hero-trace path { stroke:#ffffff; }
 .hero-image img { border-color:#ffffff; box-shadow:0 18px 40px rgba(60,10,6,.45); }
 .hero-image figcaption { color:#ffffff; }
 .portes { padding-top:56px; }
@@ -137,7 +137,7 @@
 .projets-titre, .page-tete h1 { color:var(--rouge); }
 .page-tete { border-left-width:8px; }
 .bloc h2 { color:var(--rouge); }
-.extrait { background:#ffe27a; border-left-color:var(--rouge); }
+.extrait { background:#ffffff; border-left-color:var(--rouge); }
 .fil { opacity:.55; }
 .pied { background:#7e130f; color:#ffffff; border-top:0; }
 .afaire { background:#ffffff; }
@@ -158,18 +158,27 @@
 
 /* Palette affiche : rouge, jaune vif, noir, blanc */
 .site { background:#fff; }
-.portes { max-width:none; background:#ffc928; box-shadow:0 0 0 100vmax #ffc928; clip-path:inset(0 -100vmax); margin:0 auto; padding:56px 48px 64px; }
+.portes { max-width:none; background:#1a1210; box-shadow:0 0 0 100vmax #1a1210; clip-path:inset(0 -100vmax); margin:0 auto; padding:56px 48px 64px; }
 .portes > * { max-width:360px; }
 .projets { padding-top:56px; }
 .porte, .projet, .bloc { background:#fff; border:3px solid #1a1210; box-shadow:6px 6px 0 #1a1210; }
 .porte { border-top:3px solid #1a1210; }
 .porte h2, .projet h3, .bloc h2 { color:#c4201a; }
-.hero-trace path { stroke:#ffc928; }
+.hero-trace path { stroke:#1a1210; }
 .fil { opacity:.35; }
-.extrait { background:#ffc928; border-left:8px solid #1a1210; }
+.extrait { background:#1a1210; border-left:8px solid #1a1210; }
 .hero-fil .afaire { background:#fff; }
-.projets-titre { border-left-color:#ffc928; }
+.projets-titre { border-left-color:#1a1210; }
 .pied { background:#1a1210; color:#fff; }
 @media (max-width:760px) { .portes { padding:40px 24px; } .portes > * { max-width:none; } }
 
 .hero-image img { mix-blend-mode:normal; background:transparent; filter:drop-shadow(0 6px 14px rgba(60,5,3,.35)); }
+
+.porte, .projet, .bloc { box-shadow:6px 6px 0 #c4201a; }
+.portes .porte { border-color:#fff; box-shadow:6px 6px 0 #c4201a; }
+.extrait { background:#fff; border-left:8px solid #c4201a; }
+.hero-trace path { stroke:#fff; }
+.projets-titre { border-left-color:#c4201a; }
+/* Bandeau des trois portes : gris clair (choix de rom) */
+.portes { background:#e4e4e4; box-shadow:0 0 0 100vmax #e4e4e4; }
+.portes .porte { border-color:#1a1210; }
