@@ -3,8 +3,8 @@ import './site.css';
 import Compas from '../Compas.jsx';
 import FilRouge from './FilRouge.jsx';
 
-// Nom provisoire du site : à choisir avec rom (le nom actuel désigne surtout l'outil).
-export const NOM = 'Le Compas communiste';
+// Nom du site (choisi par rom le 24/12).
+export const NOM = 'Le Fil rouge';
 
 const PAGES = [
   { id: 'voir', label: 'Voir' },
@@ -32,7 +32,7 @@ function Apparition({ children, className = '' }) {
 }
 
 const PROJETS = [
-  ['#/voir', 'Film', 'Le Fil Rouge', 'Films libres sur l\'histoire de l\'émancipation.'],
+  ['#/voir', 'Film', 'Les films', 'Films libres sur l\'histoire de l\'émancipation, de Spartacus à aujourd\'hui.'],
   ['#/voir', 'Animation', 'L\'Inexistant', 'Pâte à modeler et IA. Humour noir et utopies.'],
   ['#/film', 'Long métrage', 'Félix et la Re-Retirada', 'Animation noir et blanc, en préparation.'],
   ['#/lire', 'Poèmes', 'Poèmes en force', 'Le recueil, illustré.'],
@@ -82,7 +82,7 @@ function Voir() {
     <Page titre="Voir" chapo="Trois façons de regarder : un film qui raconte l'émancipation, des animations courtes, un long métrage en préparation.">
       <Apparition>
         <article className="bloc">
-          <h2>Le Fil Rouge</h2>
+          <h2>Les films libres</h2>
           <p>Films libres et gratuits sur l'histoire de l'émancipation. Un film de 35 minutes, de Spartacus à aujourd'hui, pensé comme un film évolutif : les critiques sont bienvenues.</p>
           <div className="cadre-video"><span>Lecteur vidéo</span><AFaire>lien YouTube du film (ou de la chaîne)</AFaire></div>
           <p className="petit">Contenu réalisé avec l'aide de l'IA.</p>

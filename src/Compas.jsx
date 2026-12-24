@@ -3,7 +3,7 @@ import './App.css';
 import MusicPlayer from './MusicPlayer.jsx';
 import Tribune from './Tribune.jsx';
 import { CRITERIA_ICONS } from './CriteriaIcons.jsx';
-import EarthBackground from './components/EarthBackground.jsx';
+import './compas-clair.css';
 
 function resizeImage(file, maxWidth = 800) {
   return new Promise((resolve) => {
@@ -53,6 +53,12 @@ export default function Compas() {
   const [installed, setInstalled] = useState(false);
   const [view, setView] = useState('compas');
   const [showIosBanner, setShowIosBanner] = useState(false);
+
+  // Apparence claire (24/12) : une classe sur <html>, retirée quand on quitte le jeu.
+  useEffect(() => {
+    document.documentElement.classList.add('compas-clair');
+    return () => document.documentElement.classList.remove('compas-clair');
+  }, []);
 
   useEffect(() => {
     const handler = (e) => { e.preventDefault(); setInstallPrompt(e); };
@@ -160,7 +166,6 @@ export default function Compas() {
 
   return (
     <>
-      <EarthBackground />
       <div style={{ position: 'relative', zIndex: 2 }}>
       <header className="topbar">
         <div className="brand">
@@ -171,7 +176,7 @@ export default function Compas() {
           </div>
         </div>
         <nav className="nav">
-          <a href="#/" style={{ color: "#e8e8f0" }}>← Accueil</a>
+          <a href="#/">← Accueil</a>
           <a href="#" className={view === 'compas' ? 'active' : ''} onClick={e => { e.preventDefault(); setView('compas'); }}>Le compas</a>
           <a href="#" className={view === 'jeu' ? 'active' : ''} onClick={e => { e.preventDefault(); setView('jeu'); }}>La Tribune</a>
         </nav>
