@@ -110,7 +110,7 @@
 
 .site { background:var(--noir); }
 .hero-fil { display:grid; grid-template-columns:1.2fr .8fr; gap:40px; align-items:center; padding-bottom:130px; }
-.hero-image { position:relative; z-index:1; margin:0; justify-self:center; max-width:420px; width:100%; }
+.hero-image { position:relative; z-index:1; margin:0; justify-self:center; max-width:460px; width:100%; }
 .hero-image img { display:block; width:100%; aspect-ratio:3/4; object-fit:cover; border:10px solid #fff0cc; box-shadow:0 18px 40px rgba(42,20,16,.25); transform:rotate(2deg); filter:grayscale(1) contrast(1.05); }
 .hero-image figcaption { margin-top:14px; font-family:"Space Mono",monospace; font-size:12px; letter-spacing:.1em; text-transform:uppercase; color:var(--gris); }
 .porte, .projet { box-shadow:0 2px 10px rgba(42,20,16,.07); }
@@ -146,3 +146,4 @@
 
 .hero-image img { aspect-ratio:auto; max-height:520px; object-fit:contain; background:#fff0cc; filter:none; }
 .hero-image img { aspect-ratio:3/4; max-height:none; object-fit:cover; }
+.hero-image img { aspect-ratio:4/3; }
