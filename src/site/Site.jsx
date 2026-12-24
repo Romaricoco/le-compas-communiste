@@ -58,14 +58,8 @@ function Accueil() {
         </figure>
       </section>
 
-      <section className="portes">
-        <Apparition><a className="porte" href="#/voir"><span className="porte-n">01</span><h2>Voir</h2><p>Les films, les animations, le long métrage.</p><span className="fleche">→</span></a></Apparition>
-        <Apparition><a className="porte" href="#/lire"><span className="porte-n">02</span><h2>Lire</h2><p>Poèmes, dessins, réflexion sur l'idée communiste.</p><span className="fleche">→</span></a></Apparition>
-        <Apparition><a className="porte" href="#/rejoindre"><span className="porte-n">03</span><h2>Rejoindre</h2><p>Écrire, recevoir la lettre, venir aux rencontres.</p><span className="fleche">→</span></a></Apparition>
-      </section>
-
       <section className="projets">
-        <h2 className="projets-titre">Tout ce qu'il y a ici</h2>
+        <h2 className="projets-titre">Au sommaire</h2>
         <div className="projets-grille">
           {PROJETS.map(([href, genre, titre, texte]) => (
             <Apparition key={titre}><a className="projet" href={href}><span className="genre">{genre}</span><h3>{titre}</h3><p>{texte}</p></a></Apparition>
