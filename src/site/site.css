@@ -143,3 +143,5 @@
 .afaire { background:#fff0cc; }
 .bouton { background:#c4201a; border-color:#7e130f; }
 .bouton:hover:not(:disabled) { background:#7e130f; border-color:#7e130f; }
+
+.hero-image img { aspect-ratio:auto; max-height:520px; object-fit:contain; background:#fff0cc; filter:none; }
