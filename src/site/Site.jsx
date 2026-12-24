@@ -49,7 +49,7 @@ function Accueil() {
           <path pathLength="1" d="M0 220 C 200 60, 380 280, 600 150 S 1000 20, 1200 120" />
         </svg>
         <div className="hero-texte">
-          <h1>Voir.<br />Lire.<br />Rejoindre.</h1>
+          <h1>Le Fil<br />rouge</h1>
           <p className="promesse"><AFaire>phrase de promesse à écrire par rom</AFaire></p>
         </div>
         <figure className="hero-image">
@@ -256,7 +256,7 @@ export default function Site() {
     <div className="site">
       <FilRouge />
       <header className="entete">
-        <a className="marque" href="#/"><span className="etoile">★</span> {NOM}</a>
+        <a className="marque" href="#/" aria-label={`${NOM} : accueil`}><span className="etoile">★</span></a>
         <button className="burger" aria-label="Menu" aria-expanded={menu} onClick={() => setMenu(!menu)}>☰</button>
         <nav className={menu ? 'ouvert' : ''}>
           {PAGES.map((p) => <a key={p.id} href={`#/${p.id}`} className={route === p.id ? 'actif' : ''}>{p.label}</a>)}

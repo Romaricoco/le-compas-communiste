@@ -147,3 +147,4 @@
 .hero-image img { aspect-ratio:auto; max-height:520px; object-fit:contain; background:#fff0cc; filter:none; }
 .hero-image img { aspect-ratio:3/4; max-height:none; object-fit:cover; }
 .hero-image img { aspect-ratio:4/3; }
+.marque { font-size:26px; line-height:1; }
