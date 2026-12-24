@@ -53,8 +53,8 @@ function Accueil() {
           <p className="promesse"><AFaire>phrase de promesse à écrire par rom</AFaire></p>
         </div>
         <figure className="hero-image">
-          <img src="/oeuvres/drapeau-rouge.webp" alt="Dessin d'un drapeau rouge, à la peinture" />
-          <figcaption>Drapeau rouge · dessin de l'auteur</figcaption>
+          <img src="/oeuvres/visage-rouge.webp" alt="Dessin d'un visage rouge" />
+          <figcaption>Dessin de l'auteur</figcaption>
         </figure>
       </section>
 

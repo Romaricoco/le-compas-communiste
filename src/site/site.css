@@ -145,3 +145,4 @@
 .bouton:hover:not(:disabled) { background:#7e130f; border-color:#7e130f; }
 
 .hero-image img { aspect-ratio:auto; max-height:520px; object-fit:contain; background:#fff0cc; filter:none; }
+.hero-image img { aspect-ratio:3/4; max-height:none; object-fit:cover; }
