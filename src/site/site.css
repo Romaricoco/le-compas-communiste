@@ -191,3 +191,12 @@
 .projet h3 { font-size:22px; margin:0; min-width:260px; }
 .projet p { font-size:15px; margin:0; flex:1; }
 @media (max-width:760px) { .projet .genre, .projet h3 { min-width:0; } .projet { gap:4px 12px; } }
+/* Bas de page en gris (rom : trop blanc) */
+:root { --noir:#c9c6c2; --noir2:#c9c6c2; }
+.site { background:#c9c6c2; }
+.bloc, .extrait, .cadre-video, .inscription input { background:#dcd9d5; }
+.projet, .projet:hover { background:transparent; border-bottom-color:rgba(26,18,16,.35); }
+/* Gris pierre */
+:root { --noir:#b9b5ae; --noir2:#b9b5ae; }
+.site { background:#b9b5ae; }
+.bloc, .extrait, .cadre-video, .inscription input { background:#cbc8c1; }
